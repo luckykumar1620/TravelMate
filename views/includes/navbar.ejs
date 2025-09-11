@@ -18,11 +18,27 @@
     padding:0.5rem 3rem 0.5rem 3rem;
     font-size:1rem;
   }
+  .navbar-brand{
+    display: flex;
+    align-items: center;
+    color: #fe424d!important;
+    font-weight: bold;
+    font-size: 1.3rem;
+  }
+  .navbar-brand span{
+    color: #fe424d;
+  }
+  .nav-link.fw-bold {
+    color: #fe424d !important;
+  }
 </style>
 
 <nav class="navbar navbar-expand-md bg-body-light border-bottom sticky-top">
   <div class="container-fluid">
-    <a class="navbar-brand" href="/listing"><i class="fa-regular fa-compass"></i></a>
+    <a class="navbar-brand" href="/listing">
+      <i class="fa-regular fa-compass"></i>
+    <span class="fw-bold" >TravelMate</span>
+    </a>
     <button class="navbar-toggler" type="button"
      data-bs-toggle="collapse" 
      data-bs-target="#navbarNavAltMarkup" 
@@ -31,7 +47,7 @@
     </button>
     <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
       <div class="navbar-nav">
-        <a class="nav-link" href="/listing">Explore</a>
+        <a class="nav-link fw-bold" style="color: #fe424d;" href="/listing">Explore</a>
       </div>
 
       <div class="navbar-nav ms-auto">
@@ -43,13 +59,13 @@
       </div>
 
       <div class="navbar-nav ms-auto">
-        <a class="nav-link" href="/listing/new">Airbnb Your Home</a>
+        <a class="nav-link fw-bold" href="/listing/new">TravelMate Your Home</a>
         <% if(!currUser){ %>
-        <a class="nav-link"  href="/signup"><b>Sign up</b></a>
-        <a class="nav-link" href="/login"><b>Login</b></a>
+        <a class="nav-link fw-bold"  href="/signup"><b>Sign up</b></a>
+        <a class="nav-link fw-bold" href="/login"><b>Login</b></a>
         <% } %>
         <% if(currUser){ %>
-        <a class="nav-link" href="/logout"><b>Logout</b></a>
+        <a class="nav-link fw-bold" href="/logout"><b>Logout</b></a>
          <% } %>
       </div>
     </div>
