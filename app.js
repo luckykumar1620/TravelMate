@@ -17,8 +17,10 @@ const flash=require("connect-flash");
 const passport=require("passport");
 const LocalStrategy=require("passport-local");
 const User=require("./models/user.js");
+const Booking = require("./models/booking.js"); 
 
 
+const bookingRoutes = require("./routes/booking.js");
 
 const {listingSchema,reviewSchema}=require("./schema.js");
 
@@ -93,6 +95,27 @@ app.use((req,res,next)=>{
     res.locals.currUser=req.user;
     next();
 });
+
+//  Auto-delete expired bookings
+async function cleanupOldBookings() {
+    try {
+        const result = await Booking.deleteMany({ endDate: { $lt: new Date() } });
+        if (result.deletedCount > 0) {
+            console.log(`🗑 Deleted ${result.deletedCount} expired bookings`);
+        }
+    } catch (err) {
+        console.error("Error deleting old bookings:", err);
+    }
+}
+
+// Run cleanup on server start
+cleanupOldBookings();
+
+// Run cleanup every 24 hours
+setInterval(cleanupOldBookings, 24 * 60 * 60 * 1000);
+
+app.use("/listing/:id/bookings", bookingRoutes);
+
 
 app.get("/demouser",async(req,res)=>{
     let fakeUser=new User({

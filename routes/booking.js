@@ -1,11 +1,12 @@
 const express = require("express");
-const router = express.Router();
+const router = express.Router({ mergeParams: true });
 const Booking = require("../models/booking");
 const Listing = require("../models/listing");
 const { isLogedIn } = require("../middleware");
 
 router.post("/", isLogedIn, async (req, res) => {
-    const { listingId, startDate, endDate } = req.body;
+    const listingId=req.params.id;
+    const {  startDate, endDate } = req.body;
 
     const start = new Date(startDate);
     const end = new Date(endDate);

@@ -23,6 +23,21 @@ router
 //new route
 router.get("/new",isLogedIn,listingControllers.renderNewForm);
 
+//search route
+router.get("/search",async(req,res)=>{
+    try {
+        const {q}=req.query;
+    if(!q){
+      return  res.redirect("/listing");
+    }
+   const listings= await Listing.find( { title: { $regex: q, $options: "i" } });
+
+   res.render("listings/index", { allListing: listings });
+    }  catch (err) {
+    req.flash("error", "Something went wrong with search");
+    res.redirect("/listing");
+  }
+})
 
 router.route("/:id")
 .get(wrapAsync(listingControllers.showListing))//show route
@@ -43,6 +58,9 @@ router.get("/:id/edit",
     isLogedIn,
     isOwner,
     wrapAsync(listingControllers.renderEditForm));
+
+
+
 
 
 module.exports=router;
