@@ -9,17 +9,18 @@
     <div class="row">
       <% bookings.forEach(booking => { %>
         <div class="col-md-6 mb-4">
-          <div class="card">
+          <div class="card h-100 shadow-small">
             <% if(booking.listing.image && booking.listing.image.url){ %>
-              <img src="<%= booking.listing.image.url %>" class="card-img-top" alt="listing_image">
+              <img src="<%= booking.listing.image.url %>" class="card-img-top" 
+                style="height: 250px; object-fit: cover;" alt="listing_image">
             <% } %>
             <div class="card-body">
               <h5 class="card-title"><%= booking.listing.title %></h5>
-              <p class="card-text"><i>Location: <%= booking.listing.location %>, <%= booking.listing.country %></i></p>
-              <p class="card-text">Price: &#8377; <%= booking.listing.price.toLocaleString("en-IN") %></p>
-              <p class="card-text">Start Date: <%= booking.startDate.toDateString() %></p>
-              <p class="card-text">End Date: <%= booking.endDate.toDateString() %></p>
-              <p class="card-text text-muted">Booked on: <%= booking.createdAt.toDateString() %></p>
+              <p class="card-text small mb-1"><i>Location: <%= booking.listing.location %>, <%= booking.listing.country %></i></p>
+              <p class="card-text small mb-1">Price: &#8377; <%= booking.listing.price.toLocaleString("en-IN") %></p>
+              <p class="card-text small mb-1">Start Date: <%= booking.startDate.toDateString() %></p>
+              <p class="card-text small mb-1">End Date: <%= booking.endDate.toDateString() %></p>
+              <p class="card-text small mb-1">Booked on: <%= booking.createdAt.toDateString() %></p>
               <a href="/listing/<%= booking.listing._id %>" class="btn btn-outline-primary">View Listing</a>
             </div>
           </div>

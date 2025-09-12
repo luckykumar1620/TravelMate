@@ -115,6 +115,7 @@ cleanupOldBookings();
 setInterval(cleanupOldBookings, 24 * 60 * 60 * 1000);
 
 app.use("/listing/:id/bookings", bookingRoutes);
+app.use("/bookings", bookingRoutes);
 
 
 app.get("/demouser",async(req,res)=>{

@@ -55,8 +55,12 @@ router.post("/", isLogedIn, async (req, res) => {
 
 //view user booking
 router.get("/mybooking",isLogedIn,async(req,res)=>{
-  const bookings=  await Booking.find({user:req.user._id}).populate("listing");
-  res.render("bookings/mybookings.ejs",{bookings})
+  let bookings=  await Booking.find({user:req.user._id}).populate("listing");
+  
+   // remove bookings where listing is null
+   bookings = bookings.filter(b => b.listing !== null);
+
+  res.render("listings/myBooking.ejs",{bookings})
 });
 
 module.exports=router;
