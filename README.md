@@ -46,37 +46,7 @@ Add your live project link here:
 - Alerts using Flash messages for success/error  
 
 ---
-
-## 📁 Project Structure
-
-TravelMate/
-│
-├─ models/
-│ ├─ booking.js
-│ ├─ listing.js
-│ └─ user.js
-│
-├─ routes/
-│ ├─ bookings.js
-│ ├─ listings.js
-│ └─ users.js
-│
-├─ views/
-│ ├─ listings/
-│ ├─ users/
-│ ├─ partials/
-│ │ ├─ footer.ejs
-│ │ └─ navbar.ejs
-│ └─ layouts/
-│
-├─ public/
-│ ├─ css/
-│ └─ js/
-│
-├─ app.js
-└─ package.json
-
-
+    
 
 ---
 
@@ -120,4 +90,17 @@ Cloudinary is used for image storage, ensure API keys are correct.
 Body padding adjusted for sticky navbar with mobile toggle.
 
 🎨 Screenshots
+### Home Page
+![Home Page](screenshots/home.png)
 
+### Listing Page
+![Listing Page](screenshots/listing.png)
+
+### My Booking Page
+![My Booking](screenshots/mybooking.png)
+
+###Login Page
+![Login Page](screenshots/login.png)
+
+###Signup Page
+![Signup Page](screenshots/signup.png)
