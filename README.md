@@ -6,8 +6,6 @@
 
 ## 🔗 Live Demo
 
-Add your live project link here:
-
 [Live Project](https://travelmate-zev3.onrender.com)
 
 ---
