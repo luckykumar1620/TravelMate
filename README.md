@@ -52,7 +52,7 @@
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/TravelMate.git
+git clone https://github.com/luckykumar1620/TravelMate
 cd TravelMate
 
 2.Install dependencies:
@@ -89,17 +89,20 @@ Body padding adjusted for sticky navbar with mobile toggle.
 
 🎨 Screenshots
 
+### 📸 Screenshots
+
 #### Home Page  
-![Home Page](screenshots/home.png)
+![Home Page](https://github.com/luckykumar1620/TravelMate/blob/main/screenshots/home.png?raw=true)
 
 #### Listing Page  
-![Listing Page](screenshots/listing.png)
+![Listing Page](https://github.com/luckykumar1620/TravelMate/blob/main/screenshots/listing.png?raw=true)
 
 #### My Booking Page  
-![My Booking](screenshots/mybooking.png)
+![My Booking](https://github.com/luckykumar1620/TravelMate/blob/main/screenshots/mybooking.png?raw=true)
 
 #### Login Page  
-![Login Page](screenshots/login.png)
+![Login Page](https://github.com/luckykumar1620/TravelMate/blob/main/screenshots/login.png?raw=true)
 
 #### Signup Page  
-![Signup Page](screenshots/signup.png)
+![Signup Page](https://github.com/luckykumar1620/TravelMate/blob/main/screenshots/signup.png?raw=true)
+
