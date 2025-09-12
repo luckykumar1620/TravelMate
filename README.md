@@ -44,32 +44,7 @@
 - Alerts using Flash messages for success/error  
 
 ---
-    
 
----
-
-## 🚀 Installation & Setup
-
-1. Clone the repository:
-```bash
-git clone https://github.com/luckykumar1620/TravelMate
-cd TravelMate
-
-2.Install dependencies:
-npm install
-
-3.Create a .env file with
-DB_URL=YOUR_MONGODB_ATLAS_URI
-CLOUDINARY_CLOUD_NAME=YOUR_CLOUD_NAME
-CLOUDINARY_KEY=YOUR_CLOUD_KEY
-CLOUDINARY_SECRET=YOUR_CLOUD_SECRET
-SESSION_SECRET=YOUR_SECRET_KEY
-
-4.Start the server:
-npm start
-
-5.Open in browser
-http://localhost:8080
 
 🔧 Usage
 
@@ -87,8 +62,6 @@ Cloudinary is used for image storage, ensure API keys are correct.
 
 Body padding adjusted for sticky navbar with mobile toggle.
 
-🎨 Screenshots
-
 ### 📸 Screenshots
 
 #### Home Page  
@@ -105,4 +78,3 @@ Body padding adjusted for sticky navbar with mobile toggle.
 
 #### Signup Page  
 ![Signup Page](https://github.com/luckykumar1620/TravelMate/blob/main/screenshots/signup.png?raw=true)
-
