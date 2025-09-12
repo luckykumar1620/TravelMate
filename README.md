@@ -88,17 +88,18 @@ Cloudinary is used for image storage, ensure API keys are correct.
 Body padding adjusted for sticky navbar with mobile toggle.
 
 🎨 Screenshots
-### Home Page
+
+#### Home Page  
 ![Home Page](screenshots/home.png)
 
-### Listing Page
+#### Listing Page  
 ![Listing Page](screenshots/listing.png)
 
-### My Booking Page
+#### My Booking Page  
 ![My Booking](screenshots/mybooking.png)
 
-###Login Page
+#### Login Page  
 ![Login Page](screenshots/login.png)
 
-###Signup Page
+#### Signup Page  
 ![Signup Page](screenshots/signup.png)
